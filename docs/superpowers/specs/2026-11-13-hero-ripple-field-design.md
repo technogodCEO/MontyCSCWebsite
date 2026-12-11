@@ -1,7 +1,7 @@
 # Hero Ripple Field (Design)
 
 **Date:** 2026-11-13
-**Status:** Approved and implemented 2026-11-13. Open questions 1–3 took the recommended default; question 4 chose the **hybrid** extent (see section 2 and "Revisions during implementation").
+**Status:** Approved and implemented 2026-11-13; merged in technogodCEO/MontyCSCWebsite#10; on-device check signed off 2026-12-11. Open questions 1–3 took the recommended default; question 4 chose the **hybrid** extent (see section 2 and "Revisions during implementation").
 **Branch:** `claude/happy-hopper-mkbbui`
 
 A faint field of monospace characters behind the hero graph. Graph events send a

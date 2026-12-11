@@ -104,7 +104,8 @@ Verification after each task: `npm run test && npm run lint`. Full gate at the e
 - [x] Phone, 390 × 844 with touch: no horizontal scroll, and tapping a node ripples.
 - [x] Three overlapping full ripples at 1920 × 1080 @2x: median frame 16.7 ms,
       p95 16.8 ms.
-- [ ] **On-device check** (spec §5): trackpad, mouse, tablet, school
+- [x] **On-device check** (spec §5; signed off by the project owner 2026-12-11,
+      starting `RIPPLE_PARAMS` kept as-is): trackpad, mouse, tablet, school
       Chromebook. Tune with `?graph-tune`; paste copied values into
       `RIPPLE_PARAMS`. If it can't be signed off, set `RIPPLE_ENABLED = false`.
 
